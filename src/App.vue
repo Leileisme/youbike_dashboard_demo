@@ -159,7 +159,7 @@ onUnmounted(() => {
             v-show="isSidebarOpen || isMobile"
             class="transition-opacity duration-200 whitespace-nowrap"
           >
-            <h1 class="font-bold text-lg leading-tight">YouBike</h1>
+            <h1 class="font-bold text-lg leading-tight">北市 YouBike</h1>
             <p class="text-xs text-slate-400">即時監控儀表板</p>
           </div>
         </div>
