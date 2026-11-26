@@ -6,7 +6,6 @@ import { ref } from 'vue'
 /**
  * 3. 這一大串以 /** 開頭的註解，叫做 JSDoc。
  * 它不是程式碼，它給 VS Code 編輯器看的。
- * 因為你說你不會 TS，這是一個「不用學 TS，但能讓編輯器有自動提示」的神兵利器！
  * 它定義了一個 YouBikeStation 物件裡面有哪些屬性以及它們是什麼資料型別 (string, number)。
  */
 /**
